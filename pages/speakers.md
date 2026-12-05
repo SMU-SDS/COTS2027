@@ -18,6 +18,13 @@ Talk title, followed by a short abstract or biography.
 
 -->
 
+## For invited speakers
+
+Please submit your talk title and abstract through the
+[online form]({{ site.abstract_form }}) and register for the conference on the
+[registration page]({{ '/registration/' | relative_url }}). The two are separate,
+so please complete both.
+
 ## Interested in speaking?
 
 Talks at COTS 2027 are by invitation. If you would like to be considered, email

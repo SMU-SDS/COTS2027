@@ -9,13 +9,14 @@ permalink: /organizers/
 COTS 2027 is organized by the Department of Statistics and Data Science at
 Southern Methodist University.
 
-| Role | Name |
-|---|---|
-| Chair | Steven Chiou |
-| Co-organizer | Stephen Robertson |
-| Local arrangements | Jonathan Thompson |
-
-All three are with the Department of Statistics and Data Science at SMU.
+| Role | Name | Institution |
+|---|---|---|
+| Chair | Steven Chiou | SMU |
+| Co-organizer | Stephen Robertson | SMU |
+| Local arrangements | Jonathan Thompson | SMU |
+| Program committee | Chuan-Fa Tang | UT Dallas |
+| Program committee | Kevin Lutz | UT Southwestern |
+| Program committee | Danhyang Lee | SMU |
 
 ## Contact
 

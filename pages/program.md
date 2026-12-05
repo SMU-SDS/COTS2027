@@ -6,7 +6,7 @@ permalink: /program/
 ---
 
 The conference runs from Friday midday, April 2, through Saturday noon, April 3. Talks are given in
-parallel sessions, with two or three rooms running at once.
+parallel sessions, with two rooms running at once.
 
 ## Friday, April 2
 
@@ -49,5 +49,7 @@ posted once it is finalized, likely in December.
 ## Posters
 
 The poster session runs alongside a reception on Friday afternoon. Posters are
-open to students and early-career researchers. Submission details appear on the
-[registration page]({{ '/registration/' | relative_url }}).
+open to students and early-career researchers. Poster presenters submit a title and
+abstract through the [online form]({{ site.abstract_form }}) and also
+[register]({{ '/registration/' | relative_url }}) for the conference, since the form
+does not register them.

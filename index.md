@@ -5,6 +5,7 @@ heading: "Conference of Texas Statisticians"
 hero: true
 cta_url: "/registration/"
 cta_text: "Registration"
+abstract_button: "Submit an abstract"
 cta_note: "Early registration ends February 19, 2027"
 permalink: /
 ---
@@ -31,8 +32,10 @@ in the department for decades and trained many of its doctoral students.
 We look forward to welcoming you to campus on April 2 and 3, 2027.
 
 <div class="notice">
-  <p>The program and poster submission link are being finalized. Check back for
-  updates.</p>
+  <p>Title and abstract submission is now open for poster presenters and invited
+  speakers. The <a href="{{ site.abstract_form }}">submission form</a> is separate
+  from <a href="{{ '/registration/' | relative_url }}">registration</a>, so
+  presenters need to complete both.</p>
 </div>
 
 ## Key dates

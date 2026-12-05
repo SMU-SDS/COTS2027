@@ -7,7 +7,11 @@ baseurl: "/COTS2027"   # repo name; use "" if the repo is named smu-sds.github.i
 institution: "Southern Methodist University"
 venue: "Dallas, Texas"
 dates: "April 2–3, 2027"
-email: "schiou@smu.edu"
+email: "cots2027@smu.edu"
+
+# Microsoft Forms respondent link for title and abstract submission, for posters and talks.
+# This form is separate from registration on the SMU eStore.
+abstract_form: "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=Lg9FD08zrUuoXJrfdgUdi_TBF5vTkqNKtsDN4SuaiSxUN0ZRT1BTS1hUSDM0VTVGRVBTRk5IWFcyMC4u"
 
 # Optional override for the header photo on every page.
 # Individual pages can set "background:" in their front matter instead.
