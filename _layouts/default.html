@@ -42,7 +42,7 @@
     {% if page.cta_url or page.abstract_button %}
     <p class="hero-buttons">
       {% if page.cta_url %}<a class="button" href="{{ page.cta_url | relative_url }}">{{ page.cta_text }}</a>{% endif %}
-      {% if page.abstract_button %}<a class="button" href="{{ site.abstract_form }}">{{ page.abstract_button }}</a>{% endif %}
+      {% if page.abstract_button %}<a class="button" href="{{ site.abstract_form }}" target="_blank" rel="noopener">{{ page.abstract_button }}</a>{% endif %}
     </p>
     {% endif %}
     {% if page.cta_note %}<p class="cta-note">{{ page.cta_note }}</p>{% endif %}

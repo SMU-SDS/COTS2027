@@ -57,7 +57,7 @@ Enter these addresses in your GPS or map app.
 |---|---|
 | Umphrey Lee Center | 3300 Dyer Street, Dallas, TX 75205 |
 | Prothro Hall | 5901 Bishop Boulevard, Dallas, TX 75205 |
-| Department of Statistics and Data Science | Heroy Hall, Suite 144, 3225 Daniel Avenue, Dallas, TX 75205 |
+| Department of Statistics and Data Science, Heroy Hall, Suite 144 | 3225 Daniel Avenue, Dallas, TX 75205 |
 | Meadows Museum Parking Garage | 5900 Bishop Boulevard, Dallas, TX 75205 |
 | Mustang Parking Center | 6001 Bush Avenue, Dallas, TX 75205 |
 

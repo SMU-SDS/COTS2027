@@ -33,7 +33,7 @@ We look forward to welcoming you to campus on April 2 and 3, 2027.
 
 <div class="notice">
   <p>Title and abstract submission is now open for poster presenters and invited
-  speakers. The <a href="{{ site.abstract_form }}">submission form</a> is separate
+  speakers. The <a href="{{ site.abstract_form }}" target="_blank" rel="noopener">submission form</a> is separate
   from <a href="{{ '/registration/' | relative_url }}">registration</a>, so
   presenters need to complete both.</p>
 </div>

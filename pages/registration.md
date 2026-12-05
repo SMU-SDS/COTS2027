@@ -11,7 +11,7 @@ permalink: /registration/
 two separate steps, and presenters need to complete both.
 
 1. Register and pay through the SMU eStore, using the Registration button below.
-2. Submit your title and abstract through the [online form]({{ site.abstract_form }}).
+2. Submit your title and abstract through the [online form]({{ site.abstract_form }}){:target="_blank" rel="noopener"}.
 </div>
 
 ## Register
@@ -20,8 +20,8 @@ Registration and payment run through the SMU eStore. Early registration ends
 February 19, 2027, and rates increase the next day.
 
 <div class="button-row">
-  <a class="button" href="https://smu.nbsstore.net/cots-2027">Registration</a>
-  <a class="button outline" href="https://smu.nbsstore.net/cots-2027-dinner-estore">Friday dinner</a>
+  <a class="button" href="https://smu.nbsstore.net/cots-2027" target="_blank" rel="noopener">Registration</a>
+  <a class="button" href="https://smu.nbsstore.net/cots-2027-dinner-estore" target="_blank" rel="noopener">Friday dinner</a>
 </div>
 
 ## Submit a title and abstract
@@ -31,7 +31,7 @@ separate online form. Poster abstracts are due March 1, 2027. Submitting the for
 does not register you, so please register above as well.
 
 <div class="button-row">
-  <a class="button" href="{{ site.abstract_form }}">Submit a title and abstract</a>
+  <a class="button" href="{{ site.abstract_form }}" target="_blank" rel="noopener">Submit a title and abstract</a>
 </div>
 
 ## Fees

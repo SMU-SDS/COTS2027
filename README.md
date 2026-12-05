@@ -15,7 +15,7 @@ _layouts/default.html  page shell used by every page
 assets/css/style.css   all styling
 assets/img/campus.svg  illustrated campus skyline used behind the headers
 index.md               home page
-pages/                 program, speakers, registration, venue, sponsors, organizers
+pages/                 program, registration, venue, sponsors, organizers
 ```
 
 ## Editing
@@ -26,10 +26,12 @@ pages/                 program, speakers, registration, venue, sponsors, organiz
   Markdown headings, lists, links, and tables all work.
 - To add a page, copy an existing file in `pages/`, change `title` and
   `permalink`, then add an entry to `_data/navigation.yml`.
-- Registration and poster links go in `pages/registration.md`. HTML comments in
-  that file mark the two spots.
-- Speakers go in `pages/speakers.md` and sponsors in `pages/sponsors.md`, each
-  with a commented template block.
+- Registration links go in `pages/registration.md`. The abstract form link is set
+  once as `abstract_form` in `_config.yml`, and every page uses it.
+- Speakers and talk titles go in the program on `pages/program.md`. Sponsors go
+  in `pages/sponsors.md`, which has a commented template block.
+- The campus map on the venue page reads its places from the numbered list in
+  `pages/venue.md`, so edit names, notes and coordinates there.
 - Edits can be made in the browser through the GitHub web editor, or locally with
   git.
 
