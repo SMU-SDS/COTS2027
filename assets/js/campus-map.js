@@ -4,7 +4,8 @@
    and were checked against SMU's own campus map. The map uses Leaflet with
    the standard OpenStreetMap tiles, which need no API key. */
 (function () {
-  var el = document.getElementById('campus-map');
+  /* The id must differ from the Campus map heading's automatic id (campus-map). */
+  var el = document.getElementById('campus-map-canvas');
   var key = document.getElementById('campus-map-key');
   if (!el || !key || !window.L) return;
 

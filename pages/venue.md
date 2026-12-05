@@ -30,7 +30,7 @@ session is a short walk away in the Great Hall of Prothro Hall.
 <!-- Each list item is a numbered place on the map. Edit names, notes, addresses
      and coordinates here, and keep the order you want the numbers to follow. -->
 <div class="campus-map">
-<div id="campus-map" class="map-canvas" role="region" aria-label="Interactive map of the SMU campus showing the conference locations"></div>
+<div id="campus-map-canvas" class="map-canvas" role="region" aria-label="Interactive map of the SMU campus showing the conference locations"></div>
 <ol id="campus-map-key" class="map-key">
 <li data-kind="venue" data-lat="32.843624" data-lng="-96.786057" data-address="3300 Dyer Street, Dallas, TX 75205"><strong>Umphrey Lee Center</strong> <span class="place-note">Registration, talks and the conference dinner</span></li>
 <li data-kind="venue" data-lat="32.838646" data-lng="-96.785822" data-address="5901 Bishop Boulevard, Dallas, TX 75205"><strong>Prothro Hall</strong> <span class="place-note">Poster session and reception in the Great Hall</span></li>
