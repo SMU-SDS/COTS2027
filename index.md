@@ -47,7 +47,7 @@ We look forward to welcoming you to campus on April 2 and 3, 2027.
 |---|---|
 | Registration opens | December 1, 2026 |
 | Early registration closes | February 19, 2027 |
-| Poster abstract deadline | March 2027 |
+| Poster abstract deadline | March 1, 2027 |
 | Registration and dinner close | April 1, 2027 |
 | Conference | Friday and Saturday, April 2–3, 2027 |
 

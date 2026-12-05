@@ -27,7 +27,7 @@ February 19, 2027, and rates increase the next day.
 ## Submit a title and abstract
 
 Poster presenters and invited speakers submit their title and abstract through a
-separate online form. Poster abstracts are due in March 2027. Submitting the form
+separate online form. Poster abstracts are due March 1, 2027. Submitting the form
 does not register you, so please register above as well.
 
 <div class="button-row">
@@ -51,5 +51,5 @@ a separate purchase, and seats are limited.
 |---|---|
 | Registration opens | December 1, 2026 |
 | Early registration closes | February 19, 2027 |
-| Poster abstract deadline | March 2027 |
+| Poster abstract deadline | March 1, 2027 |
 | Registration and dinner close | April 1, 2027 |
